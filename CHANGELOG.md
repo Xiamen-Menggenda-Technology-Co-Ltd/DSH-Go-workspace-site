@@ -1,5 +1,11 @@
 # 更新日志
 
+## 0.6.4-desktop.15 — 2026-12-16（适配 DSHarness Go v1.1.0）
+
+- **交互式提问（`questions`）协议补齐**：新增 `GET /api/v1/chat/sessions/:id/questions` 与 `POST /api/v1/chat/sessions/:id/questions/:qid/answer`，在 `$events` 桥接层支持 `question/request` 瀑布事件与答案回传，未知交互事件改为安全透传不中断事件流。
+- **Liquid Glass 液态玻璃控制面板**：升级桌面互联面板与 GO 账号弹窗样式（毛玻璃折射背景、高光描边、胶囊分页条与渐变主按钮），与 DSHarness Go v1.1.0 视觉统一。
+- **原生桥接协议版本升级**：`PLUGIN_VERSION` 升至 `1.1.0`，附带新增交互式提问单元测试（4 个核心套件 57/57 通过）。
+
 ## 0.6.4-desktop.14 — 2026-10-18 公开预览
 
 - 兼容新版 DSH 使用 browserPeer 的电脑端桥接，保留旧 operator 回退。
